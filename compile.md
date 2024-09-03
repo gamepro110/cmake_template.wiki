@@ -10,9 +10,9 @@
 
 ### supported release target
 
-- debug (debugging build, recommended)
-- release (release build with debug info)
-- dist (release build without debug info)
+- `debug` (debugging build, recommended)
+- `release` (release build with debug info)
+- `dist` (release build without debug info)
 
 ### cmake configure command
 
